@@ -12,3 +12,4 @@
 
 * En la parte superior izquierda tenemos la opción de menú Ntbook que nos llevará a la administración de Notebooks.
 
+![Borrado de notas](https://github.com/JosepCristobal/EverpobrePt/blob/master/CapEP_R/Captura18.41.42.jpg)
