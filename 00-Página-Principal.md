@@ -1,1 +1,1 @@
-En la pantalla principal de la App encontraremos el detalle de todas las notas, agrupadas en su correspondientes notebooks
+![Pantalla principal](EverpobrePt/Captura de pantalla 2018-10-14 a las 18.37.44.jpg)En la pantalla principal de la App encontraremos el detalle de todas las notas, agrupadas en su correspondientes notebooks
