@@ -1,1 +1,3 @@
-![Pantalla Principal](https://github.com/JosepCristobal/EverpobrePt/Captura de pantalla 2018-10-14 a las 18.37.44.jpg)
+# Descripción pantalla principal
+
+![Pantalla principal](https://github.com/JosepCristobal/EverpobrePt/blob/master/CapEP_R/Captura18.37.44.jpg)
