@@ -1,1 +1,1 @@
-En la pantalla principal de la App encontraremos el detállenle de tosas las notas, agrupadas en su correspondientes notebooks
+En la pantalla principal de la App encontraremos el detalle de todas las notas, agrupadas en su correspondientes notebooks
