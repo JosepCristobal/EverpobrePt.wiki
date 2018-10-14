@@ -25,5 +25,6 @@
   * Pasar todas las notas de este al principal.
   * Borrar Notebook y todas sus notas.
   * O, cancelar la operación.
+* Pulsando en la opción de menú Done, volveremos a la pantalla inicial.
 
 
