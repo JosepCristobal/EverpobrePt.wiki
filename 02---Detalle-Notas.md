@@ -9,3 +9,7 @@
 
 * También será posible añadir una ubicación geográfica a nuestra nota, a través de la edición de un mapa.
 
+![Mapa](https://github.com/JosepCristobal/EverpobrePt/blob/master/CapEP_R/Captura18.43.48.jpg)
+
+
+
