@@ -6,7 +6,7 @@
 
 ![Cambio de Nombre del NoteBook](https://github.com/JosepCristobal/EverpobrePt/blob/master/CapEP_R/Captura18.39.15.jpg)
 
-![Eliminar NoteBook](https://github.com/JosepCristobal/EverpobrePt/blob/master/CapEP_R/Captura18.39.15.jpg)
+![Eliminar NoteBook](https://github.com/JosepCristobal/EverpobrePt/blob/master/CapEP_R/Captura18.39.45.jpg)
 
 
 
