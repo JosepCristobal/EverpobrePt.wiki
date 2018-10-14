@@ -10,7 +10,13 @@
 
 ![Mantenimiento NoteBooks](https://github.com/JosepCristobal/EverpobrePt/blob/master/CapEP_R/Captura18.38.44.jpg)
 
+* Si desplazamos un ítem hacia la izquierda, nos aparecerán tres opciones de menú que nos permitirán: 
+   * Asignar al Notebook como principal.
+
 ![Cambio de Nombre del NoteBook](https://github.com/JosepCristobal/EverpobrePt/blob/master/CapEP_R/Captura18.39.15.jpg)
+
+   * Cambiar el nombre a nuestro NoteBook.
+
 
 ![Eliminar NoteBook](https://github.com/JosepCristobal/EverpobrePt/blob/master/CapEP_R/Captura18.39.45.jpg)
 
