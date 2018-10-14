@@ -11,5 +11,7 @@
 
 ![Mapa](https://github.com/JosepCristobal/EverpobrePt/blob/master/CapEP_R/Captura18.43.48.jpg)
 
+![Ubicación Registrada](https://github.com/JosepCristobal/EverpobrePt/blob/master/CapEP_R/Captura18.44.06.jpg)
+
 
 
