@@ -5,3 +5,7 @@
   * Añadir una o varias fotografías, desde la cámara o bien de la galería de imágenes.
   * También podremos añadir una fecha de caducidad para nuestra nota.
 
+![Detalle de Notas](https://github.com/JosepCristobal/EverpobrePt/blob/master/CapEP_R/Captura18.41.02.jpg)
+
+* También será posible añadir una ubicación geográfica a nuestra nota, a través de la edición de un mapa.
+
