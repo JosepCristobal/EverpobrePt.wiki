@@ -17,7 +17,13 @@
 
    * Cambiar el nombre a nuestro NoteBook.
 
-
 ![Eliminar NoteBook](https://github.com/JosepCristobal/EverpobrePt/blob/master/CapEP_R/Captura18.39.45.jpg)
+
+   * Y borrar el item/Notebook seleccionado.
+* Si el NoteBook no tiene notas asociadas, se borrará al instante.
+* Si tuviera notas asociadas, nos dará tres posibilidades:
+  * Pasar todas las notas de este al principal.
+  * Borrar Notebook y todas sus notas.
+  * O, cancelar la operación.
 
 
