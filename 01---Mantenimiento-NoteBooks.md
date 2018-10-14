@@ -6,11 +6,12 @@
 
 * El NoteBook principal, nunca será editable, a no ser que lo cambiemos a secundario y marquemos otro como principal.
 
+* En el menú superior derecha, aparece un + que nos dará la posibilidad de añadir nuevos Notebooks. Al pulsar nos saldrá una pantalla emergente en la que podremos indicar el nombre del nuevo NoteBook.
+
 ![Mantenimiento NoteBooks](https://github.com/JosepCristobal/EverpobrePt/blob/master/CapEP_R/Captura18.38.44.jpg)
 
 ![Cambio de Nombre del NoteBook](https://github.com/JosepCristobal/EverpobrePt/blob/master/CapEP_R/Captura18.39.15.jpg)
 
 ![Eliminar NoteBook](https://github.com/JosepCristobal/EverpobrePt/blob/master/CapEP_R/Captura18.39.45.jpg)
-
 
 
